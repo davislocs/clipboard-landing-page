@@ -1,0 +1,158 @@
+@use '../sass/variables' as *;
+@use '../sass/mixins' as *;
+@use "sass:map";
+
+.font-preset-hero {
+    font-size: map.get($fs, fs-xxl-mob);
+    line-height: 1.25;
+    letter-spacing: -.05rem;
+    font-weight: $fw-bold;
+    color: map.get($clr, neutral-700);
+    text-align: center;
+
+    @include screanSize($brakepoint-tablet) {
+        font-size: map.get($fs, fs-xxl-tab);
+        line-height: 1.25;
+        letter-spacing: -.075rem;
+        font-weight: $fw-bold;
+    }
+
+    @include screanSize($brakepoint-desktop) {
+        font-size: map.get($fs, fs-xxl-desk);
+        line-height: 1.25;
+        letter-spacing: -.075rem;
+        font-weight: $fw-bold;
+    }
+}
+
+.font-preset-heading-l {
+    font-size: map.get($fs , fs-xl-mob);
+    line-height: 1.25;
+    letter-spacing: -.05rem;
+    font-weight: $fw-bold;
+    color: map.get($clr, neutral-700);
+    text-align: center;
+
+    @include screanSize($brakepoint-tablet) {
+        font-size: map.get($fs, fs-xl-tab);
+        line-height: 1.25;
+        letter-spacing: -.06rem;
+        font-weight: $fw-bold;
+    }
+
+    @include screanSize($brakepoint-desktop) {
+        font-size: map.get($fs, fs-xl-desk);
+        line-height: 1.25;
+        letter-spacing: -.06rem;
+        font-weight: $fw-bold;
+    }
+}
+
+.font-preset-heading-m {
+    font-size: map.get($fs , fs-l-mob);
+    line-height: 1.25;
+    letter-spacing: -.04rem;
+    font-weight: $fw-bold;
+    color: map.get($clr, neutral-700);
+    text-align: center;
+
+    @include screanSize($brakepoint-tablet) {
+        font-size: map.get($fs, fs-l-tab);
+        line-height: 1.25;
+        letter-spacing: -.04rem;
+        font-weight: $fw-bold;
+    }
+
+    @include screanSize($brakepoint-desktop) {
+        font-size: map.get($fs, fs-l-desk);
+        line-height: 1.25;
+        letter-spacing: -.04rem;
+        font-weight: $fw-bold;
+    }
+}
+
+.font-preset-text-m {
+    font-size: map.get($fs , fs-m-mob);
+    line-height: 1.5;
+    letter-spacing: .015rem;
+    text-align: center;
+
+    @include screanSize($brakepoint-tablet) {
+        font-size: map.get($fs, fs-m-tab);
+        line-height: 1.5;
+        letter-spacing: .015rem;
+    }
+
+    @include screanSize($brakepoint-desktop) {
+        font-size: map.get($fs, fs-m-desk);
+        line-height: 1.5;
+        letter-spacing: .015rem;
+    }
+}
+
+.font-preset-text-s {
+    font-size: map.get($fs , fs-s-mob);
+    line-height: 1.5;
+    letter-spacing: .015rem;
+    text-align: center;
+
+    @include screanSize($brakepoint-tablet) {
+        font-size: map.get($fs, fs-s-tab);
+        line-height: 1.5;
+        letter-spacing: .015rem;
+    }
+
+    @include screanSize($brakepoint-desktop) {
+        font-size: map.get($fs, fs-s-desk);
+        line-height: 1.5;
+        letter-spacing: .015rem;
+    }
+}
+
+.font-preset-text-s {
+    font-size: map.get($fs , fs-m-mob);
+    line-height: 1.5;
+    letter-spacing: .015rem;
+    text-align: center;
+
+    @include screanSize($brakepoint-tablet) {
+        //add proporties
+    }
+
+    @include screanSize($brakepoint-desktop) {
+        //add proporties
+    }
+}
+
+.font-preset-btn {
+    font-size: map.get($fs , fs-xm-mob);
+    line-height: 1.5;
+    letter-spacing: .05rem;
+    font-weight: $fw-bold;
+    color: map.get($clr, primary);
+    text-align: center;
+
+    @include screanSize($brakepoint-tablet) {
+        //add proporties
+    }
+
+    @include screanSize($brakepoint-desktop) {
+        //add proporties
+    }
+}
+
+.font-preset-nav {
+    font-size: map.get($fs, fs-xm-mob);
+    line-height: 1.5;
+    letter-spacing: .05rem;
+    color: map.get($clr, neutral-700);
+    text-align: center;
+}
+
+.clr-primary {
+    color: map.get($clr, primary);
+}
+
+.clr-secondary {
+    color: map.get($clr, secondary);
+}

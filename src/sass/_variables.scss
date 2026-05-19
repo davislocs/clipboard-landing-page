@@ -1,0 +1,45 @@
+//font colors
+$clr: (
+    "primary": hsla(0, 0%, 100%, 1),
+    "secondary": hsla(180, 11%, 96%, 1),
+    "accent-1-500": hsla(171, 66%, 44%, 1),
+    "accent-1-300": hsla(171, 52%, 58%, 1),
+    "accent-2-500": hsla(233, 100%, 69%, 1),
+    "accent-2-400": hsla(232, 100%, 77%, 1), 
+    "neutral-700": hsla(210, 10%, 33%, 1),
+    "neutral-500": hsla(201, 11%, 66%, 1),
+);
+
+//font sizes
+$fs: (
+    "fs-s-mob": 1.6rem,
+    "fs-m-mob": 1.6rem,
+    "fs-xm-mob": 2rem,
+    "fs-l-mob": 2.4rem,
+    "fs-xl-mob": 2.8rem,
+    "fs-xxl-mob": 3.2rem,
+
+    "fs-s-tab": 1.6rem,
+    "fs-m-tab": 2rem,
+    "fs-l-tab": 2.4rem,
+    "fs-xl-tab": 3.6rem,
+    "fs-xxl-tab": 4rem,
+
+    "fs-s-desk": 1.6rem,
+    "fs-m-desk": 2rem,
+    "fs-l-desk": 2.4rem,
+    "fs-xl-desk": 3.6rem,
+    "fs-xxl-desk": 4.6rem,
+);
+
+//Screen break points//
+$brakepoint-desktop-l: 1200px;
+$brakepoint-desktop: 1024px;
+$brakepoint-tablet: 600px;
+
+//font weights
+$fw-regular: 400;
+$fw-bold: 600;
+
+$ff-primary: "Bai Jamjuree", "sans-serif";
+$ff-secondary: "DM Sans","sans-serif";
